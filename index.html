@@ -219,6 +219,13 @@ tbody tr:hover td{background:#0f1a31}
       <div class="ocr hidden" id="ocrPanel">
         <div class="row between"><h3>📷 Leer captura del partido</h3><button class="icon" id="ocrClose" title="Cerrar">✕</button></div>
         <input type="file" id="ocrFile" accept="image/*">
+        <img id="ocrPrev" class="prev hidden" alt="Captura">
+        <div class="row">
+          <input type="password" id="gemKey" placeholder="Clave de Gemini (se guarda solo en tu navegador)" style="flex:1;min-width:220px">
+          <button class="btn" id="ocrAI">🤖 Leer con IA</button>
+        </div>
+        <p class="muted">Consigue la clave gratis en aistudio.google.com. Solo se guarda en este navegador.</p>
+        <div id="ocrWarn"></div>
         <p class="muted" id="ocrStatus"></p>
         <div class="row">
           <label style="flex:1">Local<select id="ocrH"></select></label>
